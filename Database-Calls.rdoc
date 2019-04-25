@@ -2,6 +2,8 @@
 
 === /readArtistProfile(String userId)
 
+returns an artist object, built from the JSON below. 
+
 ((*Success response: *))
 
 ```
@@ -55,6 +57,8 @@
 
 === /readVenueProfile(String userId)
 
+returns a Venue object, built from the JSON below.
+
 ((*Success response: *))
 
 
@@ -102,7 +106,7 @@
 ((*Failure response: *))
 
 {  
-   "success":1,
+   "success":0,
    "message":"missing user_id parameter"
 }
 
@@ -110,6 +114,8 @@
 
 
 === /readGigInformation(String gig_id)
+
+returns a Gig object, built from the JSON below. 
 
 ```
 
@@ -133,3 +139,83 @@
 }
 
 ```
+
+
+((*Failure response: *))
+
+{  
+   "success":0,
+   "message":"missing parameter gig_id"
+}
+
+
+=== /readArtistTags()
+
+returns a Tags object, built from the JSON below.
+
+((*Success response: *))
+
+
+
+== Create calls 
+
+=== /createUserAccount(String userID, String userName, String userEmail)
+
+returns a confirmation String, pulled from the JSON below.
+
+((*Success response: *))
+
+{  
+   "success":1,
+   "message":"User Successfully Added"
+}
+
+
+((*Failure response: *))
+
+{  
+   "success":0,
+   "message":"missing mandatory parameters"
+}
+
+=== /createArtistProfile(Artist artist)
+
+returns a confirmation String, pulled from the JSON below.
+
+((*Success response: *))
+
+{  
+   "success":1,
+   "message":"Profile Info Added"
+}
+
+
+((*Failure response: *))
+
+{  
+   "success":0,
+   "message":"missing mandatory parameters"
+}
+
+
+
+=== /createVenueProfile(Venue venue)
+
+returns a confirmation String, pulled from the JSON below.
+
+((*Success response: *))
+
+{  
+   "success":1,
+   "message":"Profile Info Added"
+}
+
+
+((*Failure response: *))
+
+{  
+   "success":0,
+   "message":"missing mandatory parameters"
+}
+
+
