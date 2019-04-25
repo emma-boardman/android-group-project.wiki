@@ -41,6 +41,7 @@
 
 === /readVenueProfile(String userId)
 
+```
 {  
    "User_Id":"testVenue",
    "User_Name":"Bannermans",
@@ -76,3 +77,26 @@
       ]
    }
 }
+
+```
+
+=== /readGigInformation(String gig_id)
+
+```
+ {
+  "Artist_Name": "Def Leppard ",
+  "Venue_Name": "Bannermans",
+  "Gig_Id": "1",
+  "Artist_Id": "test",
+  "Venue_Id": "testVenue",
+  "Gig_Date": "2019-03-14",
+  "Start_Time": "20:00:00",
+  "End_Time": "22:00:00",
+  "Rating_Of_Artist": "4",
+  "Rating_Of_Venue": "3",
+  "Comment_On_Artist": "Excellent artist, would definitely book again. ",
+  "Comment_On_Venue": "Smelt like urine. ",
+  "Notes": "not populated"
+}
+
+```
