@@ -1,3 +1,7 @@
+== Read Calls
+
+=== /readArtistProfile(String userId)
+
 {
    "User_Id": "test",
    "User_Name": "Def Leppard ",
@@ -29,6 +33,45 @@
       ],
       "Group Type": [
          "Band"
+      ]
+   }
+}
+
+
+=== /readVenueProfile(String userId)
+
+{  
+   "User_Id":"testVenue",
+   "User_Name":"Bannermans",
+   "User_Email":"banner@mans.com",
+   "Profile_Picture":null,
+   "Tagline":"Rock & Whisky Bar Edinburgh",
+   "Description":"Established pub with atmospheric warren of nooks and crannies for whisky, real ale and live music",
+   "Facebook":"bannermansFB",
+   "Instagram":"bannermansInstagram",
+   "Twitter":"bannermansTwitter",
+   "Website":"bannermansWebsite",
+   "Location":"bannermansLocation",
+   "Address1":"212 Cowgate",
+   "PostCode":"EH1 1NQ",
+   "Phone_Number":"0131 556 3254",
+   "Overall_Rating":"3.0",
+   "Reviews":[  
+      {  
+         "Reviewer":"Def Leppard ",
+         "Comment":"Smelt like urine. ",
+         "Gig_Date":"2019-03-14"
+      }
+   ],
+   "FAQs":[  
+      {  
+         "Question":"Do you have amps available? ",
+         "Answer":"Yes, we have 2 x { ... } amp"
+      }
+   ],
+   "Tags":{  
+      "Genre":[  
+         "Rock"
       ]
    }
 }
