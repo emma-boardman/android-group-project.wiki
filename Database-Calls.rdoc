@@ -2,6 +2,7 @@
 
 === /readArtistProfile(String userId)
 
+```
 {
    "User_Id": "test",
    "User_Name": "Def Leppard ",
@@ -36,7 +37,7 @@
       ]
    }
 }
-
+```
 
 === /readVenueProfile(String userId)
 
