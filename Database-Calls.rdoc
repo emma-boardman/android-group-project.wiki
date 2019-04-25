@@ -368,14 +368,12 @@ returns a list of Entities i.e. can return artist or venue), to then be converte
          "Location":"Edinburgh",
          "Profile_Picture":null,
          "Soundcloud":"test"
-      }  
-
-(etc. etc. etc. until no more entities to display)
-     
+      }     
    ]
 }
 
 ```
+(etc. etc. etc. until no more entities to display)
 
 ((*Failure responses: *))
 
