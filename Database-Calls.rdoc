@@ -155,6 +155,234 @@ returns a Tags object, built from the JSON below.
 
 ((*Success response: *))
 
+```
+{  
+   "data":{  
+      "Experience":[  
+         "0 - 1 years",
+         "2 years",
+         "3 years",
+         "5+ years"
+      ],
+      "Instruments":[  
+         "Accordion",
+         "Acoustic Guitar",
+         "Bagpipes",
+         "Banjo",
+         "Bass",
+         "Bassoon",
+         "Canjon",
+         "Cello",
+         "Clarinet",
+         "Double Bass",
+         "Drums",
+         "Fiddle",
+         "Flute",
+         "French Horn",
+         "Guitar",
+         "Harmonica",
+         "Keyboard",
+         "Mandolin",
+         "Oboe",
+         "PA",
+         "Piano",
+         "Saxophone",
+         "Sitar",
+         "Trombone",
+         "Trumpet",
+         "Tuba",
+         "Ukelele",
+         "Viola",
+         "Violin",
+         "Vocals",
+         "Voice"
+      ],
+      "Genre":[  
+         "Alternative Rock",
+         "Barbershop",
+         "Be-Bop",
+         "Black Metal",
+         "Calypso",
+         "Classic Rock",
+         "Country",
+         "Death Metal",
+         "Disco",
+         "Dixieland",
+         "Doom Metal",
+         "Dubstep",
+         "EDM",
+         "Folk",
+         "Function Band",
+         "Grime",
+         "Grunge",
+         "Hair Metal",
+         "Hard Rock",
+         "Hip-Hop",
+         "House",
+         "Indie Rock",
+         "Jazz",
+         "Jazz Funk",
+         "Jazz Fusion",
+         "Latin",
+         "Metal",
+         "Pop",
+         "Pop Punk",
+         "Prog Rock",
+         "Punk",
+         "R & B",
+         "Rap Metal",
+         "Reggae",
+         "Reggaeton",
+         "Rock",
+         "Ska Punk",
+         "Soul",
+         "Stoner Rock",
+         "Swing",
+         "Swing Dance",
+         "Techno",
+         "Thrash Metal",
+         "Traditional"
+      ],
+      "Group Type":[  
+         "Band",
+         "Choir",
+         "DJ",
+         "Ensemble",
+         "Orchestra",
+         "Quartet",
+         "Solo Artist"
+      ],
+      "Looking For":[  
+         "Collaboration",
+         "Events",
+         "Festivals",
+         "Open Mics",
+         "Paid Gigs",
+         "Regular Spots",
+         "Unpaid Gigs"
+      ]
+   }
+}
+```
+
+((*Failure response: *))
+
+```
+{  
+   "success":0,
+   "message":"Tag Category not found"
+}
+
+```
+
+=== /readUserIdandType(String userEmail)
+
+returns a JSON object.
+
+((*Success response: *))
+
+```
+{  
+   "data":{  
+      "User_Email":"testing1@gmail.com",
+      "User_Id":"test",
+      "User_type":"Artist"
+   },
+   "success":1
+}
+
+```
+
+((*Failure responses: *))
+
+(in event of user_email being present, but user not in db)
+
+```
+{  
+   "success":0,
+   "message":"User not found"
+}
+
+```
+
+(in event of user_email not being present)
+
+```
+{  
+   "success":0,
+   "message":"missing parameter user_email"
+}
+
+```
+
+=== /readUserIds() 
+
+returns a list of Entities i.e. can return artist or venue), to then be converted into POJO by the relevant object fromJSON method
+
+((*Success responses: *))
+
+{  
+   "success":1,
+   "data":[  
+      {  
+         "User_Id":"test",
+         "User_Name":"fityguhji",
+         "User_Email":"testing1@gmail.com",
+         "Date_Joined":"2019-03-27",
+         "Tagline":"Stadium Rock Perennials ",
+         "Description":"Def Leppard are an English rock band formed in 1977 in Sheffield as part of the new wave of British heavy metal movement.",
+         "Facebook":"defleppard",
+         "Instagram":"defleppard",
+         "Twitter":"",
+         "Website":"defleppard.com",
+         "Location":"Sheffield",
+         "Profile_Picture":null,
+         "Soundcloud":"defleppardsoundcloud"
+      },
+      {  
+         "User_Id":"Ud0ZuQMdhoaNHGOUktI6BTjLzWS2",
+         "User_Name":"The Sorries ",
+         "User_Email":"oasistest@gmail.com",
+         "Date_Joined":"2019-03-29",
+         "Tagline":"Live covers duo",
+         "Description":"A duo who sing, play and banter their way through a show which features a host of traditional tunes from the much-loved Scottish songbook. ",
+         "Facebook":"thesorries",
+         "Instagram":"",
+         "Twitter":"thesorries",
+         "Website":"thesorries.wordpress.com",
+         "Location":"Edinburgh",
+         "Profile_Picture":null,
+         "Soundcloud":"innit"
+      },
+      {  
+         "User_Id":"3Wijk0TRSvcwqeQbK2TwN2lk2FH3",
+         "User_Name":"The Indos",
+         "User_Email":"artist098@gmail.com",
+         "Date_Joined":"2019-04-24",
+         "Tagline":"Heavy enough for the guys groovy enough for the girls",
+         "Description":"Born and bred in North Edinburgh, The Indos are an alternative rock band who take influence from the mod, pop, and heavier rock that emerged from British rock bands of the 1960s. ",
+         "Facebook":"TheIndos",
+         "Instagram":null,
+         "Twitter":"TheIndos",
+         "Website":null,
+         "Location":"Edinburgh",
+         "Profile_Picture":null,
+         "Soundcloud":"test"
+      }  
+
+(etc. etc. etc. until no more entities to display)
+     
+   ]
+}
+
+```
+
+((*Failure responses: *))
+
+{  
+   "success":0,
+   "message":"missing parameter user_type"
+}
 
 
 == Create calls 
